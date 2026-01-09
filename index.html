@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מבוא למערכות מידע וניהול נתונים</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- React CDN -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Heebo', sans-serif;
+      background: linear-gradient(120deg, #f5f7fa, #c3cfe2);
+      color: #1f2933;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      color: #1e40af;
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+    }
+
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e0e7ff;
+      color: #1e40af;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 10px;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #1e40af;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>מבוא למערכות מידע וניהול נתונים</h1>
+    <p>קורס יסוד להבנת העולם הדיגיטלי, הנתונים והמערכות הארגוניות המודרניות</p>
+  </header>
+
+  <div id="root"></div>
+
+  <footer>
+    © 2026 | קורס מבוא למערכות מידע וניהול נתונים
+  </footer>
+
+  <script type="text/babel">
+    function App() {
+      return (
+        <>
+          <section>
+            <h2>מה לומדים בקורס?</h2>
+            <div className="grid">
+              <div className="card">
+                <span className="badge">יסודות</span>
+                <h3>מערכות מידע</h3>
+                <p>הבנת מבנה מערכות מידע, תהליכים ארגוניים, וזרימת מידע בארגונים מודרניים.</p>
+              </div>
+              <div className="card">
+                <span className="badge">Data</span>
+                <h3>ניהול נתונים</h3>
+                <p>מודלים של נתונים, בסיסי נתונים רלציוניים, SQL, ואחסון מידע.</p>
+              </div>
+              <div className="card">
+                <span className="badge">חדשנות</span>
+                <h3>מגמות עדכניות</h3>
+                <p>Big Data, בינה מלאכותית, LLM, ענן, אבטחת מידע וטרנספורמציה דיגיטלית.</p>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <h2>למה הקורס חשוב?</h2>
+            <div className="grid">
+              <div className="card">
+                <h3>הבנה טכנולוגית</h3>
+                <p>כל מנהל ואיש מקצוע חייב להבין מערכות מידע בעידן הדיגיטלי.</p>
+              </div>
+              <div className="card">
+                <h3>קבלת החלטות מבוססת נתונים</h3>
+                <p>למידה כיצד נתונים תומכים בהחלטות עסקיות ואסטרטגיות.</p>
+              </div>
+              <div className="card">
+                <h3>הכנה לשוק העבודה</h3>
+                <p>בסיס לקריירות ב-IT, ניתוח נתונים, ניהול מוצר וניהול מערכות.</p>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <h2>טכנולוגיות בהן ניגע</h2>
+            <div className="grid">
+              <div className="card"><p>HTML, CSS, JavaScript</p></div>
+              <div className="card"><p>React ויישומי Web מודרניים</p></div>
+              <div className="card"><p>SQL ובסיסי נתונים</p></div>
+              <div className="card"><p>Cloud, AI ו-Data Analytics</p></div>
+            </div>
+          </section>
+
+          <section style={{ textAlign: 'center' }}>
+            <h2>רוצים להתחיל?</h2>
+            <p>הצטרפו לקורס שייתן לכם בסיס חזק בעולם מערכות המידע והנתונים.</p>
+            <button>הרשמה לקורס</button>
+          </section>
+        </>
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<App />);
+  </script>
+
+</body>
+</html>
